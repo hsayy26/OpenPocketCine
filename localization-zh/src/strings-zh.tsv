@@ -1,0 +1,530 @@
+monitor_settings_language	语言
+monitor_settings_language_system	跟随系统
+monitor_view_assists	查看辅助
+monitor_ev	EV
+monitor_your_cameras	你的相机
+monitor_no_cameras_saved_yet	还没有保存相机
+monitor_cancel	取消
+monitor_cancel_connecting_to_x	取消连接 %1$s
+monitor_scanning	扫描中
+monitor_rename_setup	重命名连接方案
+monitor_forget_x_setup	忘记 %1$s 方案
+monitor_add_setup	添加方案
+monitor_remove_from_favorites	取消收藏
+monitor_add_to_favorites	加入收藏
+monitor_x_frames	%1$s 帧
+monitor_grid_view	网格视图
+monitor_list_view	列表视图
+monitor_sort_clips	片段排序
+monitor_filter	筛选
+monitor_temp	温度
+monitor_storage	存储
+monitor_camera	相机
+monitor_lens	镜头
+monitor_more	更多 ⌄
+monitor_disp_2_clean	DISP 2 纯净
+monitor_disp_1_live	DISP 1 实时
+monitor_disp	DISP
+monitor_false_color	假色
+monitor_recenter_focus	对焦回中
+monitor_orientation	方向
+monitor_show_db_values	显示 dB 数值
+monitor_horizontal	水平
+monitor_vertical	垂直
+monitor_thirds	三分线
+monitor_phi_grid	黄金分割网格
+monitor_diagonal	对角线
+monitor_frame_scale	画幅比例
+monitor_mask_outside_frame	画幅外遮罩
+monitor_mask_opacity	遮罩不透明度
+monitor_guide_opacity	参考线不透明度
+monitor_custom_ratio	自定义比例
+monitor_x_size	%1$s 尺寸
+monitor_ratio	比例
+monitor_1_00_2_00_in_0	1.00×–2.00×，步进 0.01。
+monitor_direction	方向
+monitor_traffic_lights	信号灯
+monitor_show	显示
+monitor_crush_clip_compensation	压暗/过曝补偿
+monitor_sensitivity	灵敏度
+monitor_color	颜色
+monitor_mono_background	单色背景
+monitor_scale	缩放
+monitor_read	读数
+monitor_reference_key	参考键
+monitor_reference_display	参考显示
+monitor_units	单位
+monitor_highlight	高光
+monitor_midtone	中间调
+monitor_midtone_marks	中间调标记
+monitor_threshold	阈值
+monitor_waiting_for_picture	等待画面
+monitor_privacy	隐私
+monitor_terms	条款
+monitor_no_level_data	无电平数据
+monitor_destination	目标位置
+monitor_coming_soon	即将推出
+monitor_share	分享
+monitor_back	返回
+monitor_options	选项
+monitor_hop_to_internet	切换到互联网
+monitor_project	项目
+monitor_loading_projects	正在加载项目…
+monitor_retry	重试
+monitor_select_a_project	选择项目
+monitor_no_projects	暂无项目
+monitor_create_new_project	新建项目
+monitor_export	导出
+monitor_filename	文件名
+monitor_file	文件
+monitor_destination_x	目标位置：%1$s
+monitor_collapse	收起
+monitor_nothing_in_this_tab_to_filter	此标签页没有可筛选的内容。
+monitor_clear_all_filters	清除全部筛选
+monitor_start_new_session	开始新会话
+monitor_show_x_media	显示 %1$s 素材
+monitor_step_x_of_x	第 %1$s 步 / 共 %2$s 步
+monitor_pair_a_camera	配对相机
+monitor_target	目标
+monitor_report_a_problem	反馈问题
+monitor_share_diagnostics	分享诊断信息
+monitor_watch_a_feed	观看画面源
+monitor_preparing_playback	正在准备播放…
+monitor_mode	模式
+monitor_brightness	亮度
+monitor_raise_trace_intensity_in_bright_light	强光环境下可提高轨迹亮度。
+monitor_encoded_code_percentage_source_calibration_unavailable	编码码值百分比。源校准不可用。
+monitor_guide_lines	参考线
+monitor_trace_zoom	轨迹缩放
+monitor_magnifies_only_the_chroma_trace_the	只放大色度轨迹，刻度网格保持 1:1。
+monitor_raise_trace_intensity_when_the_chroma	色度图不易看清时可提高轨迹亮度。
+monitor_safe_clip	安全过曝
+monitor_safe_crush	安全压暗
+monitor_middle_gray	中灰
+monitor_opacity	不透明度
+monitor_share_selected	分享所选
+monitor_delete_selected	删除所选
+monitor_x_selected	已选 %1$s 项
+monitor_select_all	全选
+monitor_all	全部
+monitor_share_2	分享
+monitor_camera_battery_x_percent	相机电量 %1$s%%
+monitor_camera_battery_unavailable	相机电量不可用
+monitor_ramp	渐变
+monitor_preset_ramp_x	预设渐变  %1$s
+monitor_sign_in	登录
+monitor_log_out	退出登录
+monitor_not_configured	未配置
+monitor_signed_out	已退出登录
+monitor_connected	已连接
+monitor_connection	连接
+monitor_current_transport	当前传输方式
+monitor_phase	阶段
+monitor_camera_wi_fi	相机 Wi-Fi
+monitor_saved	已保存
+monitor_none	无
+monitor_layout_for	布局适用于
+monitor_ev_meter	EV 测光表
+monitor_enabled	已启用
+monitor_lut	LUT
+monitor_look	风格
+monitor_choose_look	选择风格
+monitor_open	打开
+monitor_remote_shutter	远程快门
+monitor_auto_rotate_feed	自动旋转画面
+monitor_input_orientation	输入与方向
+monitor_gimbal	云台
+monitor_joystick_sensitivity	摇杆灵敏度
+monitor_head_tracking_experimental	头部跟踪（实验）
+monitor_on_screen_joystick	屏幕摇杆
+monitor_size	尺寸
+monitor_invert_pan	反转平移
+monitor_invert_tilt	反转俯仰
+monitor_dead_zone	死区
+monitor_response_curve	响应曲线
+monitor_controller	控制器
+monitor_gimbal_joystick	云台摇杆
+monitor_gamepad	游戏手柄
+monitor_short_confirmation_pulses_for_switches_settings	开关、设置和控件会给出短促的确认振动。
+monitor_prevents_auto_lock_while_this_app	应用打开时阻止自动锁屏。监看时屏幕应保持常亮。
+monitor_touch_safety	触控与安全
+monitor_record_confirmation	录制确认
+monitor_ask_before_starting_or_stopping_recording	开始或停止录制前先确认，避免误触。
+monitor_haptics	振动反馈
+monitor_keep_screen_awake	保持屏幕常亮
+monitor_panel	屏幕面板
+monitor_hdr_display	HDR 显示
+monitor_recording_border	录制边框
+monitor_device_battery	设备电量
+monitor_operator_setup	操作员设置
+monitor_disconnect	断开连接
+monitor_active_link	当前链路
+monitor_no_camera_connected	未连接相机
+monitor_full_resolution_caching	原始分辨率缓存
+monitor_local_media_cache	本地素材缓存
+monitor_cache_limit	缓存上限
+monitor_clear_cache	清除缓存
+monitor_clearing	正在清除…
+monitor_clear	清除
+monitor_app_information	应用信息
+monitor_theme	主题
+monitor_protocol_implementation	协议实现
+monitor_app_version	应用版本
+monitor_project_legal	项目与法律
+monitor_source_code	源代码
+monitor_what_this_app_stores_on_this	本应用在这台手机上存储的内容。
+monitor_licenses	许可证
+monitor_apache_2_0_and_third_party	Apache 2.0 与第三方声明。
+monitor_notice	声明
+monitor_attribution_shipped_with_the_app	随应用附带的署名信息。
+monitor_tell_us_what_happened_in_the	告诉我们应用里发生了什么。可选择是否附带技术细节和回信邮箱。
+monitor_help_feedback	帮助与反馈
+monitor_report_status	反馈状态
+monitor_report_id	反馈编号
+monitor_use_this_id_if_you_follow	如需跟进，请提供此编号。
+monitor_queued_report	待发送的反馈
+monitor_remove_the_unsent_report_from_this	从这台手机删除未发送的反馈。
+monitor_discard	丢弃
+monitor_automatic_error_reports	自动错误报告
+monitor_off	关闭
+monitor_reporting_privacy	报告隐私
+monitor_what_reports_contain_retention_and_how	报告包含什么、保存多久，以及如何申请删除。
+monitor_diagnostic_options	诊断选项
+monitor_save_or_remove_reports_on_this	在这台手机上保存或删除报告
+monitor_save_diagnostic_report	保存诊断报告
+monitor_keep_a_copy_or_share_it	留存副本，或分享给支持团队。
+monitor_save	保存
+monitor_delete_saved_feed_reports	删除已保存的画面源报告
+monitor_delete	删除
+monitor_parade	分量图
+monitor_filter_format	格式
+monitor_filter_resolution	分辨率
+monitor_filter_size	大小
+monitor_filter_shape	画幅
+monitor_filter_date	日期
+monitor_filter_rating	评分
+monitor_filter_colour	色彩
+monitor_filter_storage	存储位置
+monitor_filter_session	会话
+monitor_filter_start	起始
+monitor_filter_end	结束
+monitor_filter_follow_latest	跟随最新
+appkit_announcing_over_bluetooth	正在通过蓝牙广播
+appkit_pair_a_new_camera_to_start	配对一台新相机即可开始监看。
+appkit_open_multiview	打开多机位
+appkit_media_library	素材库
+appkit_settings	设置
+appkit_pair_a_new_camera	配对新相机
+appkit_rename_camera	重命名相机
+appkit_give_this_camera_a_name_you	给这台相机起一个你认得出的名字。
+appkit_name	名称
+appkit_save	保存
+appkit_cancel	取消
+appkit_rename_setup	重命名连接方案
+appkit_name_this_connection_setup_leave_it	为这个连接方案命名。留空则使用默认名称。
+appkit_remove_camera	移除相机？
+appkit_this_removes_x_from_this_phone	这会从这台手机移除 %1$s。之后仍可重新配对。
+appkit_remove	移除
+appkit_rename	重命名
+appkit_stop_recording	停止录制？
+appkit_start_recording	开始录制？
+appkit_stop	停止
+appkit_start	开始
+appkit_editing_x	正在编辑 %1$s
+appkit_tap_an_eye_to_show_or	点眼睛图标可显示或隐藏
+appkit_done	完成
+appkit_drag_to_set	拖动设定
+appkit_camera	相机
+appkit_not_set	未设置
+appkit_multiview	多机位
+appkit_ok	确定
+appkit_close_anyway	仍然关闭
+appkit_exit_multiview	退出多机位
+appkit_guides	参考线
+appkit_layout	布局
+appkit_multiview_tools	多机位工具
+appkit_disp	DISP
+appkit_add_camera	添加相机
+appkit_tc_x	时码 %1$s
+appkit_looking_for_nearby_cameras	正在搜索附近的相机…
+appkit_timecode_jam	时码同步
+appkit_mode	模式
+appkit_rec_run_counts_only_while_recording	「录制运行」只在录制时计时；「自由运行」则一直计时。
+appkit_set	设置
+appkit_cameras	相机
+appkit_each_camera_counts_from_the_start	每台相机都从写入它的起始时间开始计时，最多相差几帧。正在录制或关闭录制时码的相机会被跳过。
+appkit_swift_core	Swift 核心
+appkit_swift_core_isn_t_loaded_build	Swift 核心未加载。请在 arm64 设备上用 `just android-core` 构建。
+appkit_bluetooth	蓝牙
+appkit_turn_on	打开
+appkit_open_settings	打开设置
+appkit_allow	允许
+appkit_location	位置信息
+appkit_android_10_and_11_only_find	Android 10 和 11 只有开启位置信息才能发现蓝牙相机。
+appkit_still_looking	仍在搜索
+appkit_before_you_pair	配对之前
+appkit_choose_the_network	选择网络
+appkit_this_phone_is_on	本机已连接
+appkit_connected_password_saved	已连接 · 密码已保存
+appkit_connected	已连接
+appkit_saved_on_this_phone	已保存在本机
+appkit_password_saved	密码已保存
+appkit_nearby	附近
+appkit_scan_again	重新扫描
+appkit_network	网络
+appkit_this_phone_s_current_network	本机当前网络
+appkit_this_phone_joins_it_too	本机也会加入
+appkit_before_you_connect	连接之前
+appkit_wpa2_or_wpa2_wpa3_mixed	WPA2 或 WPA2/WPA3 混合
+appkit_wpa3_only_networks_can_refuse_some	仅支持 WPA3 的网络可能拒绝部分相机。
+appkit_devices_can_see_each_other	设备之间可以互访
+appkit_guest_networks_with_client_isolation_block	开启客户端隔离的访客网络会阻断画面传输。
+appkit_camera_within_range	相机在范围内
+appkit_the_camera_leaves_its_own_wi	相机会离开自己的 Wi-Fi，加入这个网络。
+appkit_password	密码
+appkit_saved_on_this_phone_multiview_can	已保存在本机，多机位可以复用。
+appkit_hotspot_is_on	热点已开启
+appkit_hotspot_not_detected_yet_it_can	尚未检测到热点。相机加入后可能才会出现。
+appkit_in_settings_hotspot	设置 › 热点
+appkit_turn_on_hotspot	开启热点
+appkit_lets_the_camera_join_this_phone	让相机加入这台手机。
+appkit_use_the_2_4_ghz_band	使用 2.4 GHz 频段
+appkit_every_x_camera_supports_2_4	所有 %1$s 相机都支持 2.4 GHz。
+appkit_hotspot_name	热点名称
+appkit_hotspot_name_2	热点名称
+appkit_the_camera_is_looking_for_this	相机正在寻找这台手机的热点…
+appkit_the_network_name_shown_in_settings	设置 › 热点 中显示的网络名称。
+appkit_hotspot_password	热点密码
+appkit_android_keeps_it_private_copy_it	Android 会保密保存：请到 设置 › 热点 复制一次，之后会记在这里。
+appkit_this_phone_s_hotspot	本机热点
+appkit_finishing_camera_scan	正在完成相机扫描…
+appkit_connecting	正在连接…
+appkit_other_network	其他网络…
+appkit_connect_over_wi_fi	通过 Wi-Fi 连接
+appkit_connect_over_hotspot	通过热点连接
+appkit_cameras_are_using_this_network_remove	有相机正在使用这个网络。请先移除它们再修改。
+appkit_other_network_2	其他网络
+appkit_network_name	网络名称
+appkit_next	下一步
+appkit_password_2	密码
+appkit_report_unavailable	无法发送反馈
+appkit_this_build_cannot_send_a_report	此版本无法发送反馈。可在配对菜单用「分享诊断信息」，或在系统的「诊断选项」中保存诊断报告。
+appkit_report_a_problem	反馈问题
+appkit_tell_us_what_happened_technical_details	告诉我们发生了什么。技术细节默认不附带，勾选后才会包含。最多可附加三张照片。发送不会开启自动报告。
+appkit_discard_the_queued_report_before_sending	请先丢弃待发送的反馈，再发送新的。
+appkit_what_happened	发生了什么？
+appkit_reply_email_optional	回信邮箱（可选）
+appkit_include_technical_details	附带技术细节
+appkit_off_by_default_review_the_preview	默认关闭。发送前请查看预览。包含应用与设备版本、连接事件和错误，不含任何画面。
+appkit_technical_details_preview	技术细节预览
+appkit_photos_or_screenshots_optional	照片或截图（可选）
+appkit_choose_up_to_3_images_you	最多选择 3 张你有权分享的图片。位置信息会被移除。不会自动拍摄。图片只随本次反馈发送。
+appkit_add_photos_or_screenshots	添加照片或截图
+appkit_preparing_images	正在处理图片…
+appkit_selected_photo_x	已选照片 %1$s
+appkit_opencapture_receives_this_through_sentry_sending	OpenCapture 通过 Sentry 接收这些内容。发送不会开启自动报告。请只分享你有权发送的图片，不要包含密码等敏感信息。
+appkit_reporting_privacy	报告隐私
+appkit_send_report	发送反馈
+appkit_discard	丢弃
+appkit_help_improve_x	帮助改进 %1$s
+appkit_optional_crash_error_and_feed_dropout	可选的崩溃、错误与画面中断报告只用于提升应用稳定性与可靠性，通过 Sentry 发送给 OpenCapture。自动报告不包含任何图片，也不含画面、截图或 GPS 位置。可随时在「系统」中修改。
+appkit_reporting_privacy_2	报告隐私
+appkit_enable_automatic_reports	启用自动报告
+appkit_not_now	以后再说
+controls_higher_sensitivity_catches_finer_edges_but	灵敏度越高越能捕捉细微边缘，但细节丰富的场景可能出现噪点。
+controls_choose_the_edge_color_that_stays	选择在常见场景中始终清晰可辨的边缘颜色。
+controls_shows_the_picture_in_black_and	峰值开启时以黑白显示画面，让边缘更突出。LUT 仍保持选中。
+controls_show_a_compact_color_key_over	假色开启时在实时画面上显示紧凑色标。
+controls_switch_between_native_0_255_encoded	在原生 0-255 编码码值与 0-100 IRE 监看刻度之间切换。
+controls_high_zebra_warns_when_bright_detail	高光斑马纹在补偿当前 Log 曲线后，提示高光细节接近过曝。
+controls_midtone_zebra_gives_a_curve_compensated	中间调斑马纹提供经曲线补偿的参考带，用于人脸或主体曝光。
+controls_encoded_code_percentage_source_calibration_unavailable	编码码值百分比。源校准不可用。
+controls_stops_of_crush_clip_tolerance_before	通道指示亮起前的压暗/过曝容差档数。与直方图信号灯共用。
+controls_af_s_focuses_once_af_c	AF-S 单次对焦；AF-C 持续追焦；其余模式使用相机支持的跟踪模式。
+controls_shift_toward_blue	偏蓝
+controls_shift_toward_green	偏绿
+controls_shift_toward_magenta	偏洋红
+controls_shift_toward_amber	偏琥珀
+controls_reset	重置
+controls_unlock_monitor_controls	解锁监看控件
+controls_lock_monitor_controls	锁定监看控件
+controls_shooting_mode	拍摄模式
+controls_capture_mode	拍摄模式
+controls_stop_recording_to_change_mode	停止录制后才能切换模式。
+controls_drag_to_set	拖动设定
+controls_audio_controls_unavailable	音频控制不可用
+controls_gimbal	云台
+controls_motion_control	运动控制
+controls_x_experimental	%1$s · 实验功能
+controls_motion_control_caps	运动控制
+controls_minimize	最小化
+controls_loop	循环
+controls_repeat_back_and_forth_until_stop	来回重复，直到停止。
+controls_clear	清除
+controls_restart	重新开始
+controls_resume	继续
+controls_pause	暂停
+controls_stop	停止
+controls_reset_caps	重置
+controls_set	设定
+controls_clear_x	清除 %1$s
+controls_a_b	A → B
+controls_b_c	B → C
+controls_resume_caps	继续
+controls_pause_caps	暂停
+controls_stop_caps	停止
+controls_expand_motion_control	展开运动控制
+controls_lut	LUT
+controls_done	完成
+controls_couldn_t_delete_lut	无法删除 LUT
+controls_the_lut_could_not_be_deleted	该 LUT 无法删除。
+controls_ok	确定
+controls_clear_x_2	清除 %1$s？
+controls_this_removes_the_stored_lut_from	这会从此设备删除已保存的 LUT，且无法撤销。
+controls_clear_lut	清除 LUT
+controls_cancel	取消
+controls_import_cube	导入 .cube
+controls_exposure	曝光
+controls_ev	" EV"
+controls_split_comparison	分屏对比
+controls_split	分屏
+controls_left_right	左右
+controls_top_bottom	上下
+controls_show_x_media	显示 %1$s 素材
+controls_caching_x_x	正在缓存 %1$s %2$s
+controls_retry	重试
+controls_listing_clips_on_camera	正在列出相机上的片段…
+controls_querying_card_storage	正在查询存储卡容量…
+controls_x_clip_x_found_so_far	目前找到 %1$s 个片段
+controls_filters	筛选
+controls_clear_all	全部清除
+controls_filter	筛选
+controls_back	返回
+controls_media	素材
+controls_focus_pull	焦点转换
+controls_edit	编辑
+controls_next	下一步
+controls_run	运行
+controls_add_points	添加标记点
+controls_no_marks_yet	还没有标记点。
+controls_new_hold	新建停顿点
+controls_deleting_x_x	正在删除 %1$s %2$s…
+controls_x_of_x	%1$s / %2$s
+controls_keep_originals_downloaded_for_playback	保留下载的原始文件以供回放。
+controls_originals_and_playback_proxies_downloaded_from	从相机下载的原始文件与回放代理文件。
+controls_remove_downloaded_picture_files_while_keeping	删除已下载的画面文件，但保留片段列表。
+controls_checking	检查中…
+controls_could_not_read_the_cache	无法读取缓存。
+controls_could_not_clear_the_cache_try	无法清除缓存，请重试。
+controls_clear_cache	清除缓存？
+controls_delete_x_item_x_from_the	从相机删除 %1$s 个素材？
+controls_delete	删除
+controls_new_x_project	新建 %1$s 项目
+controls_creates_a_blank_project_in_your	在你的工作区创建一个空白项目。
+controls_project_name	项目名称
+controls_create	创建
+controls_leave_camera_wi_fi	离开相机 Wi-Fi？
+controls_we_ll_hop_to_home_wi	我们会切换到家庭 Wi-Fi 或蜂窝网络，方便你登录并选择项目。完成后相机会自动重连。
+controls_hop	切换
+controls_x_image_preview	%1$s 图像预览
+controls_return_to_multiview	返回多机位
+controls_operator_setup	操作员设置
+controls_display_mode_unavailable	显示模式不可用
+controls_waiting_for_live_view	等待实时画面
+controls_photo_preview_for_x	%1$s 的照片预览
+controls_preparing_image	正在准备图像…
+controls_back_to_media	返回素材
+controls_hide_photo_info	隐藏照片信息
+controls_show_photo_info	显示照片信息
+controls_delete_all	全部删除
+controls_delete_photo_from_the_camera_card	从相机存储卡删除照片
+controls_share_photo	分享照片
+controls_remove_from_favorites	取消收藏
+controls_add_to_favorites	加入收藏
+controls_delete_this_photo_from_the_camera	从相机删除这张照片？
+controls_preview_of_x	%1$s 的预览
+controls_no_shooting_data_in_this_file	此文件没有拍摄数据
+controls_media_unavailable	素材不可用
+controls_this_media_is_no_longer_available	该素材已不可用。
+controls_close	关闭
+controls_no_media_service_is_available_for	这台相机没有可用的素材服务。
+controls_view_assist	查看辅助
+controls_apply_this_monitor_tool_to_the	将此监看工具应用到当前画面。
+controls_show_the_native_monitor_in_hdr	显示支持时以 HDR 呈现原生监看画面。
+controls_picture	画面
+controls_processing	处理中
+controls_link_speed	链路速度
+controls_card_read_speed	存储卡读取速度
+controls_test_link_speed	测试链路速度
+controls_testing	测试中…
+controls_test	测试
+controls_coming_soon	即将推出…
+controls_gyro_logging	陀螺仪记录
+controls_log_gyro_with_camera_recordings	随相机录制一起记录陀螺仪数据
+controls_mount_this_phone_firmly_to_the	将这台手机牢固固定在相机上。在 Gyroflow 中同步导出的日志。
+controls_status	状态
+controls_phone_mount	手机安装方向
+controls_choose_the_phone_s_position_relative	选择手机相对相机的位置。拍摄过程中请勿改变安装方式；整体转动拍摄设备无需重新选择。
+controls_configure	配置
+controls_open	打开
+controls_remote_shutter	远程快门
+controls_auto_rotate_feed	自动旋转画面
+controls_gyro_logs	陀螺仪日志
+controls_saved_motion_logs	已保存的运动日志
+controls_share_a_log_with_the_matching	把日志与对应的相机视频一起分享，然后在 Gyroflow 中选择镜头与安装方向。
+controls_share_a_log_with_the_matching_2	把日志与对应的相机视频一起分享，然后在 Gyroflow 中选择镜头。已配置的手机安装方向会写入每份新日志。
+controls_show_the_camera_s_exposure_meter	在 DISP 1 画面左侧显示相机测光表。自动与手动模式都读取相机数值，不改变曝光设置。
+controls_anamorphic_desqueeze	宽银幕去挤压
+controls_enabled	已启用
+controls_look	风格
+controls_choose_look	选择风格
+controls_false_color	假色
+controls_scale	缩放
+controls_reference_key	参考键
+controls_reference_display	参考显示
+controls_peaking	峰值对焦
+controls_sensitivity	灵敏度
+controls_color	颜色
+controls_mono_background	单色背景
+controls_zebra	斑马纹
+controls_units	单位
+controls_highlight	高光
+controls_midtone	中间调
+controls_midtone_marks	中间调标记
+controls_threshold	阈值
+controls_colour	色彩
+controls_waveform	波形图
+controls_mode	模式
+controls_brightness	亮度
+controls_parade	分量图
+controls_histogram	直方图
+controls_vectorscope	矢量示波器
+controls_trace_zoom	轨迹缩放
+controls_traffic_lights	信号灯
+controls_opacity	不透明度
+controls_safe_border_clip	安全过曝边界
+controls_safe_border_crush	安全压暗边界
+controls_middle_gray	中灰
+controls_panel	屏幕面板
+controls_hdr_display	HDR 显示
+controls_save_current_settings	保存当前设置
+controls_save	保存
+controls_save_preset	保存预设
+controls_saves_the_camera_s_current_exposure	保存相机当前的曝光与白平衡。
+controls_delete_preset	删除预设？
+controls_x_is_removed_from_this_phone	%1$s 已从这台手机移除。相机不受影响。
+controls_recall	调用
+controls_rename_preset	重命名预设
+controls_saves_the_monitor_as_it_is	按当前状态保存监看设置。相机不受影响。
+controls_save_over_preset	覆盖预设？
+controls_x_takes_the_monitor_as_it	%1$s 会套用当前的监看设置。
+controls_join_the_same_camera_wi_fi	请先让本机加入与共享手机相同的相机 Wi-Fi。在那台手机上打开 操作员设置 → 分享 → 显示 Wi-Fi 二维码，用「相机」扫描后加入网络，再回到这里。
+controls_no_shared_feeds_on_this_network	此网络上没有共享画面源。请确认两台设备已加入同一相机 Wi-Fi，并已开启「共享此画面源」。如被询问，请允许本地网络。
+controls_watch_a_feed	观看画面源
+controls_already_joined_choose_the_shared_feed	已加入？在下方选择共享画面源。共享手机上请只在应用内保持相机连接。
+controls_find_shared_feeds	查找共享画面源
+controls_this_feed_needs_a_passcode	此画面源需要通行码。
+controls_passcode	通行码
+controls_join	加入
+controls_reconnecting_x_of_x	正在重连… %1$s / %2$s
+controls_joining	正在加入…
