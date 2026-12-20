@@ -1,0 +1,123 @@
+name: Build Simplified Chinese APK
+
+# Self-use build: takes the upstream OpenPocketCine tree at a fixed commit, applies the
+# Simplified Chinese localization in localization-zh/, compiles the debug APK on a GitHub
+# runner, and publishes the APK (and the build log) as a GitHub Release so it can be
+# downloaded from a plain link.
+#
+# No Play keystore, Sentry DSN or Play service account is involved: this is a sideload build.
+# It never touches the fork's main branch, and it always builds upstream + this patch, so the
+# stale fork tree cannot leak into the artifact.
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [zh-hans]
+    paths:
+      - "localization-zh/**"
+      - ".github/workflows/build-zh-apk.yml"
+
+permissions:
+  contents: write # publish the release
+
+concurrency:
+  group: zh-apk-${{ github.repository }}
+  cancel-in-progress: false
+
+env:
+  # The upstream commit this branch's Chinese build is based on.
+  BASE_SHA: 8348c1cb91e1838e65ca0ee72199009c6f038b6a
+  SWIFT_ANDROID_SDK_ID: swift-6.3.3-RELEASE_android
+
+jobs:
+  apk:
+    name: Build zh-Hans debug APK
+    runs-on: ubuntu-24.04
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Fetch the upstream tree to localize
+        run: |
+          set -euo pipefail
+          git init -q src
+          git -C src remote add origin https://github.com/erik-sutton95/OpenPocketCine.git
+          git -C src fetch -q --depth 1 origin "$BASE_SHA"
+          git -C src checkout -q --detach FETCH_HEAD
+          git -C src rev-parse HEAD
+
+      - name: Apply the Chinese localization to the app
+        run: python3 localization-zh/apply.py app src
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          cache-read-only: true
+
+      - name: Set up Android NDK 27
+        uses: nttld/setup-ndk@v1
+        with:
+          ndk-version: r27c
+          link-to-sdk: true
+
+      - name: Check out the pinned OpenCine next to the app
+        working-directory: src
+        run: ./scripts/checkout-opencine.sh
+
+      - name: Add the Language card's host parameter to camera-controls
+        run: python3 localization-zh/apply.py opencine OpenCine
+
+      - name: Install the Swift 6.3.3 Android SDK
+        working-directory: src
+        run: ./scripts/ci-install-swift-android.sh
+
+      - name: Build the debug APK
+        working-directory: src/Apps/Android
+        run: |
+          set -o pipefail
+          ./gradlew assembleDebug --no-daemon --stacktrace 2>&1 | tee "$GITHUB_WORKSPACE/build.log"
+
+      - name: Publish the APK or the build log
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          cd "$GITHUB_WORKSPACE"
+          tag="zh-${GITHUB_RUN_NUMBER}"
+          version="$(grep -E '^openpocketcine.versionName=' src/Apps/Android/gradle.properties | cut -d= -f2 || true)"
+          apk="src/Apps/Android/app/build/outputs/apk/debug/app-debug.apk"
+          assets=()
+          if [ -f "$apk" ]; then
+            cp "$apk" "OpenPocketCine-zh-${version}-${GITHUB_RUN_NUMBER}.apk"
+            assets+=("OpenPocketCine-zh-${version}-${GITHUB_RUN_NUMBER}.apk")
+            title="简体中文 debug APK ${version} (${GITHUB_RUN_NUMBER})"
+          else
+            title="简体中文构建失败 ${GITHUB_RUN_NUMBER}"
+          fi
+
+          {
+            echo "Base: erik-sutton95/OpenPocketCine@${BASE_SHA}"
+            echo "Shipped locales: en, zh-Hans"
+            echo
+            echo '```'
+            tail -n 200 build.log 2>/dev/null || echo "no build log"
+            echo '```'
+          } > notes.md
+
+          if [ -f build.log ]; then
+            cp build.log "build-${GITHUB_RUN_NUMBER}.log"
+            assets+=("build-${GITHUB_RUN_NUMBER}.log")
+          fi
+
+          gh release create "$tag" "${assets[@]}" \
+            --repo "${{ github.repository }}" \
+            --title "$title" \
+            --notes-file notes.md \
+            --latest
