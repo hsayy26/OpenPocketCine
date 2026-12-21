@@ -292,3 +292,9 @@ ManualProblemReportUi.kt	You can attach up to three photos, 1 MB each and 3 MB t
 MonitorCapturePolicy.kt	Take photo	拍照
 MonitorCapturePolicy.kt	Stopping recording	正在停止录制
 LiveSheet.kt	RESOLUTION	分辨率
+AssistGeometry.kt	Traffic Lights	红绿灯
+GyroCopy.kt	Done	完成
+GyroCopy.kt	Delete	删除
+GyroLogSections.kt	Today	今天
+LiveStreamPresentation.kt	Cancel	取消
+LiveStreamViews.kt	Go live	开始直播
