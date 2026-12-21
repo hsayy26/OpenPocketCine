@@ -189,3 +189,106 @@ GyroCopy.kt	Starts	起点
 GyroCopy.kt	Smoothness	平滑度
 GyroCopy.kt	No gaps	无缺失
 GyroCopy.kt	Calibrate phone mount	校准手机安装方向
+LiveSheet.kt	SHUTTER	快门
+LiveSheet.kt	WHITE BALANCE	白平衡
+LiveSheet.kt	FOCUS	对焦
+LiveSheet.kt	APERTURE	光圈
+LiveSheet.kt	MODE	模式
+LiveSheet.kt	AUDIO	音频
+LiveSheet.kt	COLOR	色彩
+LiveSheet.kt	SHOOTING MODE	拍摄模式
+LiveSheet.kt	Sensitivity	感光度
+LiveSheet.kt	Angle · speed	角度 · 速度
+LiveSheet.kt	Kelvin · auto · tint	色温 · 自动 · 色调
+LiveSheet.kt	Aperture strategy	光圈策略
+LiveSheet.kt	Exposure	曝光
+LiveSheet.kt	Channel · wind · direction · vocal	声道 · 防风 · 指向 · 人声
+LiveSheet.kt	Color mode	色彩模式
+LiveSheet.kt	Frame rate	帧率
+LiveControlSheets.kt	Capture mode	拍摄模式
+LiveControlSheets.kt	drag to set	拖动设置
+LiveControlSheets.kt	Audio control unavailable	音频控制不可用
+LiveControlSheets.kt	Audio control refused	相机拒绝了音频控制
+CaptureLists.kt	Face Priority	人脸优先
+CaptureLists.kt	Auto Native ISO	自动原生 ISO
+CaptureLists.kt	AWB Lock	AWB 锁定
+CaptureLists.kt	Kelvin	色温
+CaptureLists.kt	Tint	色调
+CaptureLists.kt	Neutral	中性
+CaptureLists.kt	Angle	角度
+CaptureLists.kt	Compensation	补偿
+CaptureLists.kt	Face priority	人脸优先
+CaptureQuickValues.kt	Showcase	展示
+CaptureQuickValues.kt	Lock	锁定
+CaptureQuickValues.kt	Priority	优先
+AssistGeometry.kt	Crush/Clip Compensation	压暗/过曝补偿
+AssistGeometry.kt	Flips the monitor for a camera pointed back at you or mounted upside down. 	相机对着你、或者倒装时，把画面翻转过来。
+AssistGeometry.kt	The recording and the scopes are never mirrored.	录制文件和示波器永远不会跟着镜像。
+AssistGeometry.kt	Top-to-bottom, for an underslung mount. Both on turns it 180°.	上下翻转，用于倒吊安装。两个都开等于转 180°。
+AssistGeometry.kt	Meters the camera's audio. Available while live view is up.	显示相机的音频电平，实时画面在线时可用。
+AssistAudioOverlay.kt	Audio levels unavailable	音频电平不可用
+GyroCopy.kt	GYRO ARMED	陀螺仪待命
+GyroCopy.kt	GYRO REC	陀螺仪录制中
+GyroCopy.kt	GYRO SAVING	陀螺仪保存中
+GyroCopy.kt	GYRO GAPS	陀螺仪有缺口
+GyroCopy.kt	GYRO ERROR	陀螺仪出错
+GyroCopy.kt	MOUNT MOVED	支架被移动
+GyroCopy.kt	calibrated mount	已校准支架
+GyroCopy.kt	not calibrated	未校准
+GyroCopy.kt	. IBIS is still on	。IBIS 仍然开着
+CamerasMapping.kt	IN USE	使用中
+CamerasMapping.kt	LAST USED	上次使用
+CamerasScreens.kt	tap to reconnect	点按重新连接
+DiscoveryPermissions.kt	Nearby devices	附近设备
+LiveStreamPresentation.kt	Connecting	连接中
+LiveStreamPresentation.kt	1080p from camera	相机输出 1080p
+LiveStreamPresentation.kt	1080p upscaled	1080p 放大
+LiveStreamPresentation.kt	 upscaled	 放大
+LiveStreamPresentation.kt	 from camera	 来自相机
+LiveStreamPresentation.kt	Use the rtmps:// address the service gave you.	填服务商给你的 rtmps:// 地址。
+LiveStreamPresentation.kt	Use an rtmps:// or rtmp:// address.	填 rtmps:// 或 rtmp:// 地址。
+CameraSettingsPresets.kt	Camera presets	相机预设
+CameraSettingsPresets.kt	Connect a camera to save or recall its presets.	连接相机后才能保存或调用它的预设。
+CameraSettingsPresets.kt	This camera reports no exposure or white balance it can set right now.	这台相机当前没有可设置的曝光或白平衡。
+CameraSettingsPresets.kt	No presets saved for this camera model yet.	这个机型还没有保存过预设。
+CameraSettingsPresets.kt	White balance	白平衡
+CameraSettingsPresets.kt	not offered by this camera	此相机不支持
+CameraSettingsPresets.kt	read-only on this camera	此相机只读
+CameraSettingsPresets.kt	value not offered by this camera	此相机不支持该值
+CameraSettingsPresets.kt	not available in this mode	当前模式不可用
+CameraSettingsPresets.kt	not available while recording	录制中不可用
+CameraSettingsPresets.kt	not available right now	当前不可用
+CameraSettingsPresets.kt	refused by the camera	相机拒绝
+CameraSettingsPresets.kt	camera not connected	相机未连接
+CameraSettingsPresets.kt	no control of the camera	无法控制相机
+CameraSettingsPresets.kt	not sent	未发送
+CameraSettingsPresets.kt	not applied by the camera	相机未应用
+CameraSettingsPresets.kt	replaced by a newer change	被更新的更改取代
+CameraSettingsPresets.kt	link dropped before it confirmed	确认前链路已断开
+CameraSettingsPresets.kt	not confirmed by the camera	相机未确认
+LutPicker.kt	Creative	创意
+LutPicker.kt	Center	居中
+LutPicker.kt	Divider	分界
+LutPicker.kt	Where log ends and the LUT starts. Drag the line on the picture or set it here.	Log 结束、LUT 开始的位置。可以在画面上拖这条线，也可以在这里设置。
+LutPicker.kt	Looks for the displayed picture	查找与当前画面匹配的风格
+LutPicker.kt	Manual camera conversion	手动相机转换
+DiagnosticCenterRuntime.kt	Email support	邮件联系支持
+DiagnosticCenterRuntime.kt	copied compact diagnostics	已复制精简诊断
+DiagnosticCenterRuntime.kt	report a problem	反馈问题
+DiagnosticCenterRuntime.kt	recent:	最近：
+LiveZoomChrome.kt	, digital crop	，数字裁切
+LiveZoomChrome.kt	; double tap for digital zoom	；双击进行数字变焦
+ManualProblemReport.kt	Waiting to send	等待发送
+ManualProblemReport.kt	Report removed from this phone	报告已从这台手机删除
+ManualProblemReport.kt	Could not remove this report. Please try again.	没能删除这份报告，请再试一次。
+ManualProblemReport.kt	Reporting is unavailable in this build	此版本无法发送报告
+ManualProblemReport.kt	The queued report is missing	排队中的报告不见了
+ManualProblemReportUi.kt	A report is already waiting to send.	已经有一份报告在等待发送。
+ManualProblemReportUi.kt	This build cannot send a report.	此版本无法发送报告。
+ManualProblemReportUi.kt	Add a description and check the optional email address.	请填写描述，并检查可选的邮箱地址。
+ManualProblemReportUi.kt	Couldn't open this image. Please choose another photo or screenshot.	打不开这张图片，换一张照片或截图吧。
+ManualProblemReportUi.kt	This image is too large to attach. Please choose a smaller image.	这张图太大加不进去，换一张小一点的。
+ManualProblemReportUi.kt	You can attach up to three photos, 1 MB each and 3 MB total.	最多附三张照片，每张 1 MB、合计 3 MB。
+MonitorCapturePolicy.kt	Take photo	拍照
+MonitorCapturePolicy.kt	Stopping recording	正在停止录制
+LiveSheet.kt	RESOLUTION	分辨率
