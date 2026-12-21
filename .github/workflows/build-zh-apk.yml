@@ -10,6 +10,7 @@ name: Build Simplified Chinese APK
 # stale fork tree cannot leak into the artifact.
 #
 # Copy tables: localization-zh/src/opencine-copy.tsv, opencine-copy2.tsv, opencine-copy3.tsv.
+# v2: the main monitor's sheets, assist overlays, gyro panel, presets and streaming copy.
 
 on:
   workflow_dispatch:
