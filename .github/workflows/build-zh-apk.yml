@@ -8,6 +8,8 @@ name: Build Simplified Chinese APK
 # No Play keystore, Sentry DSN or Play service account is involved: this is a sideload build.
 # It never touches the fork's main branch, and it always builds upstream + this patch, so the
 # stale fork tree cannot leak into the artifact.
+#
+# Copy tables: localization-zh/src/opencine-copy.tsv, opencine-copy2.tsv, opencine-copy3.tsv.
 
 on:
   workflow_dispatch:
