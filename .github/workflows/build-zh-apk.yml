@@ -8,18 +8,17 @@ name: Build Simplified Chinese APK
 # No Play keystore, Sentry DSN or Play service account is involved: this is a sideload build.
 # It never touches the fork's main branch, and it always builds upstream + this patch, so the
 # stale fork tree cannot leak into the artifact.
-#
-# Copy tables: localization-zh/src/opencine-copy.tsv, opencine-copy2.tsv, opencine-copy3.tsv.
-# v2: the main monitor's sheets, assist overlays, gyro panel, presets and streaming copy.
 
 on:
   workflow_dispatch:
   push:
     branches: [zh-hans]
     paths:
-      # Any edit to the translation or to the patch script rebuilds.
+      # Any edit to the translated table rebuilds. (This file is added in the same commit as the
+      # table, so the first push already carries both.)
       - "localization-zh/src/**"
       - "localization-zh/apply.py"
+      - "localization-zh/keystore.b64"
       - ".github/workflows/build-zh-apk.yml"
 
 permissions:
@@ -100,6 +99,31 @@ jobs:
           set -o pipefail
           ./gradlew assembleDebug --no-daemon --stacktrace 2>&1 | tee -a "$GITHUB_WORKSPACE/build.log"
 
+      # Gradle's assembleDebug stops at a v2-only signature when minSdk >= 24, and several Chinese
+      # ROM installers (vivo / OPPO 应用安装器) then reject the package with 软件包似乎无效 /
+      # 安装包缺乏开发者证书 because they look for a JAR (v1) developer certificate. Re-sign the
+      # built APK with our own stable keystore and all three schemes so the installer sees a cert.
+      - name: Re-sign the APK with a v1+v2+v3 developer certificate
+        env:
+          KEYSTORE_PASS: ${{ vars.ZH_KEYSTORE_PASS || 'zhhans2026' }}
+        working-directory: src/Apps/Android
+        run: |
+          set -euo pipefail
+          apk=app/build/outputs/apk/debug/app-debug.apk
+          sdk="${ANDROID_HOME:-${ANDROID_SDK_ROOT:-/usr/local/lib/android/sdk}}"
+          bt="$(ls -d "$sdk"/build-tools/*/ 2>/dev/null | sort -V | tail -1)"
+          echo "build-tools: $bt" | tee -a "$GITHUB_WORKSPACE/build.log"
+          base64 -d "$GITHUB_WORKSPACE/localization-zh/keystore.b64" > /tmp/zh-keystore.jks
+          "$bt/zipalign" -p -f 4 "$apk" /tmp/zh-aligned.apk
+          "$bt/apksigner" sign \
+            --ks /tmp/zh-keystore.jks --ks-pass "pass:$KEYSTORE_PASS" \
+            --key-pass "pass:$KEYSTORE_PASS" --ks-key-alias zh \
+            --min-sdk-version 29 \
+            --v1-signing-enabled true --v2-signing-enabled true --v3-signing-enabled true \
+            --out /tmp/zh-signed.apk /tmp/zh-aligned.apk
+          "$bt/apksigner" verify -v --min-sdk-version 21 --print-certs /tmp/zh-signed.apk 2>&1 | tee -a "$GITHUB_WORKSPACE/build.log"
+          cp /tmp/zh-signed.apk "$apk"
+
       - name: Publish the APK or the build log
         if: always()
         env:
@@ -122,7 +146,9 @@ jobs:
           {
             echo "Base: erik-sutton95/OpenPocketCine@${BASE_SHA}"
             echo "Shipped locales: en, zh-Hans"
-            echo "Patched: res values-zh-rCN + hardcoded Kotlin copy (localization-zh/src/opencine-copy*.tsv)"
+            echo "Signature: v1 + v2 + v3, self-signed zh-Hans cert (installable on vivo/OPPO installers)"
+            echo
+            echo "如果手机上装过旧版本，请先卸载再装（签名证书与原 debug 包不同）。"
             echo
             echo '```'
             tail -n 400 build.log 2>/dev/null || echo "no build log"
