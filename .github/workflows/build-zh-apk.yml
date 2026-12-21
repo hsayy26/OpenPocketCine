@@ -11,6 +11,13 @@ name: Build Simplified Chinese APK
 
 on:
   workflow_dispatch:
+  push:
+    branches: [zh-hans]
+    paths:
+      # Any edit to the translation or to the patch script rebuilds.
+      - "localization-zh/src/**"
+      - "localization-zh/apply.py"
+      - ".github/workflows/build-zh-apk.yml"
 
 permissions:
   contents: write # publish the release
@@ -104,6 +111,7 @@ jobs:
           {
             echo "Base: erik-sutton95/OpenPocketCine@${BASE_SHA}"
             echo "Shipped locales: en, zh-Hans"
+            echo "Patched: res values-zh-rCN + hardcoded Kotlin copy (localization-zh/src/opencine-copy*.tsv)"
             echo
             echo '```'
             tail -n 200 build.log 2>/dev/null || echo "no build log"
