@@ -1,0 +1,37 @@
+name: Ingest the screen copy (4)
+
+on:
+  push:
+    paths:
+      - ".github/workflows/ingest5.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  ingest:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: zh-hans
+      - name: Append the missing rows
+        run: |
+          set -euo pipefail
+          cat >> localization-zh/src/opencine-copy3.tsv <<'ROWS'
+          AssistGeometry.kt	Traffic Lights	红绿灯
+          GyroCopy.kt	Done	完成
+          GyroCopy.kt	Delete	删除
+          GyroLogSections.kt	Today	今天
+          LiveStreamPresentation.kt	Cancel	取消
+          LiveStreamViews.kt	Go live	开始直播
+          ROWS
+          tail -n 6 localization-zh/src/opencine-copy3.tsv
+      - name: Commit it
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add localization-zh/src/opencine-copy3.tsv
+          git commit -m "localization-zh: six screen-copy rows"
+          git push origin HEAD:zh-hans
