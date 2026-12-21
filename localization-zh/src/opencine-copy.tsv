@@ -1,0 +1,287 @@
+# UI copy that OpenCine/OpenPocketCine still hardcodes as Kotlin literals.
+# Columns: scope <TAB> English literal <TAB> Chinese
+# scope "*" applies to every .kt file under src/main of the OpenCine modules and the app;
+# a file name (e.g. CamerasMapping.kt) restricts the edit to that file, which is how the
+# short, collision-prone labels ("Continue", "Pair") are kept from hitting logic values.
+# apply.py replaces the whole quoted literal, so interpolation and escapes stay untouched.
+*	Nothing selected yet	还没有选择
+*	Find your camera	找到你的相机
+*	Nearby cameras	附近的相机
+*	Turn the camera on and keep this phone nearby.	打开相机，让手机保持在近处。
+*	Looking for cameras	正在寻找相机
+*	No cameras yet	还没有相机
+*	Choose the camera that matches your screen	选择与你屏幕匹配的那台相机
+*	Monitoring opens when the picture is ready	画面就绪后就会进入监看
+*	Nearby · ready to connect	附近 · 可以连接
+*	Not found. Power it on to reconnect	没找到。请开机后重新连接
+*	In use by another device	已被其他设备占用
+*	Ready to pair	可以配对
+*	Approve on the camera	在相机上确认
+*	Join camera Wi-Fi	加入相机 Wi-Fi
+*	Open video link	打开视频链路
+*	Scanning for camera…	正在扫描相机…
+*	Scanning for cameras	正在扫描相机
+*	Waiting for the camera	正在等待相机
+*	Turn off DJI Frame Tap and force quit DJI Mimo on every phone near the camera.	关闭相机附近每台手机上的 DJI「敲屏即拍」，并彻底退出 DJI Mimo。
+*	Couldn’t connect over Camera Wi-Fi	无法通过相机 Wi-Fi 连接
+*	Couldn’t return the camera to its Wi-Fi	无法让相机回到它自己的 Wi-Fi
+*	This setup cannot be added.	无法添加这个连接方案。
+*	Try again	再试一次
+*	Edit setup	编辑方案
+*	Pair again	重新配对
+*	Open Settings	打开设置
+*	Clear cache	清除缓存
+*	Clear cache?	清除缓存？
+*	2 selected	已选 2 项
+*	Start recording	开始录制
+*	Stop recording	停止录制
+*	Record confirmation	录制确认
+*	Elapsed time unknown	已录时长未知
+*	Share selected clips	分享所选片段
+*	Loop playback turns on	循环播放已开启
+*	Shooting mode	拍摄模式
+*	Nothing to upload.	没有可上传的内容。
+*	Preparing to share	正在准备分享
+*	Status Bar	状态栏
+*	A stripped-back image. Same elements as DISP 1. Status, tool and capture bars start off. Pin which view assists stay on.	精简画面：元素与 DISP 1 相同，状态栏、工具栏和拍摄栏默认关闭。可固定保留需要的查看辅助。
+*	Could not delete that clip.	无法删除该片段。
+*	Could not open that clip.	无法打开该片段。
+*	This clip is not cached on the phone.	这个片段还没有缓存在手机上。
+*	Close camera control	关闭相机控制
+*	Close camera settings	关闭相机设置
+*	Arrange the bars, readouts and tools directly on the monitor.	在监看画面上直接排布状态栏、读数和工具。
+*	Connect to arrange this on the monitor.	连接后可在监看画面上排布。
+*	View assists that stay on in clean view	在纯净视图下保持开启的查看辅助
+*	Running timecode on the status bar.	状态栏显示走时时间码。
+*	Recording codec chip on the status bar.	状态栏显示录制编码标签。
+*	Color mode chip on the status bar.	状态栏显示色彩模式标签。
+*	Remaining media time on the status bar.	状态栏显示剩余录制时间。
+*	No view assists on	未开启查看辅助
+*	The encoder refused these settings.	编码器拒绝了这些设置。
+*	Live View	实时画面
+*	Enable Auto LUT	开启自动 LUT
+*	Disable Auto LUT	关闭自动 LUT
+*	Auto LUT	自动 LUT
+*	Try experimental shared Wi-Fi	试用实验性共享 Wi-Fi
+*	Remove camera	移除相机
+*	Change display mode	切换显示模式
+*	Stop all recording	停止全部录制
+*	Record all	全部录制
+*	Move earlier	前移
+*	Move later	后移
+*	Add camera	添加相机
+*	On Wi-Fi	在 Wi-Fi 上
+*	Camera Wi-Fi	相机 Wi-Fi
+*	HDMI capture	HDMI 采集
+*	How will your cameras connect?	你的相机如何连接？
+*	How should this camera connect?	这台相机如何连接？
+*	Hotspot name	热点名称
+*	Network name	网络名称
+*	Leave it empty only for an open network.	只有开放网络才留空。
+*	Hide password	隐藏密码
+*	Show password	显示密码
+*	Preparing the report…	正在准备报告…
+*	Couldn't prepare a diagnostic report. Please try again.	无法生成诊断报告，请重试。
+*	Couldn't attach the diagnostic report. Please try again.	无法附加诊断报告，请重试。
+*	This phone keeps one report until Sentry accepts it or you discard it.	在 Sentry 接收或你丢弃之前，这台手机只保留一份报告。
+*	Audio levels	音频电平
+*	Reset tint to neutral	把色调重置为中性
+*	Unlock exposure	解锁曝光
+*	Gimbal stick	云台摇杆
+*	Gimbal controls	云台控制
+*	The .cube file could not be read.	无法读取这个 .cube 文件。
+*	The LUT could not be deleted.	无法删除这个 LUT。
+*	Exposure compensation in stops	曝光补偿（档）
+*	Filter popup	筛选面板
+*	Connect the camera to list clips on the body.	连接相机后可列出机身上的片段。
+*	No cached clips here. Connect the camera to list clips on the body.	这里没有缓存片段。连接相机后可列出机身上的片段。
+*	Waiting for camera color	正在等待相机的色彩
+*	Auto · no conversion needed	自动 · 无需转换
+*	Instant playback	即时回放
+*	Remove favorite star	取消收藏
+*	Favorite this shot	收藏这个镜头
+*	Archive is empty or missing.	归档为空或缺失。
+*	Internet required	需要联网
+*	Download over internet	通过互联网下载
+*	Download failed	下载失败
+*	Convert log	转换 Log
+*	Output curve	输出曲线
+*	Bake LUT	烧录 LUT
+*	Apply the selected LUT to exports.	把所选 LUT 应用到导出文件。
+*	No LUT selected. Pick one in view assists.	未选择 LUT，请在查看辅助里挑一个。
+*	MOV preserves quality; MP4 is more widely compatible.	MOV 保留画质；MP4 兼容性更好。
+*	Save to Photos	保存到相册
+*	Size unavailable	大小未知
+*	Converted log	已转换的 Log
+*	Google Drive	Google 云端硬盘
+*	NAS (SMB)	NAS（SMB）
+*	Backblaze B2	Backblaze B2
+*	Vimeo Review	Vimeo 审片
+*	Camera exposure meter, unavailable	相机测光表，不可用
+*	Fit feed in frame	画面适配画幅
+*	Fill frame with feed	画面铺满画幅
+*	Delete the whole burst series	删除整个连拍序列
+*	Photo format	照片格式
+*	Playback source	回放来源
+*	Bit rate	码率
+*	How this phone reaches the camera.	这台手机如何连到相机。
+*	The camera this monitor shows.	当前监看的相机。
+*	Link Health	链路状况
+*	No live path.	没有实时链路。
+*	Share Diagnostics	分享诊断信息
+*	No app is available for that action.	没有应用可以处理该操作。
+*	Not measured	未测量
+*	Not connected	未连接
+*	Remote shutter	远程快门
+*	Auto-Rotate Feed	自动旋转画面
+*	Originals and playback proxies downloaded from the camera.	从相机下载的原始文件与回放代理文件。
+*	Remove downloaded picture files while keeping the clip list.	删除已下载的画面文件，但保留片段列表。
+*	Keep originals downloaded for playback.	保留下载的原始文件以供回放。
+*	Report a problem	反馈问题
+*	Tell us what happened in the app. Choose whether to include technical details and an email for a reply.	告诉我们应用里发生了什么。可选择是否附带技术细节和回信邮箱。
+*	Recenter focus	对焦回中
+*	Recording format	录制格式
+*	Recording options	录制选项
+*	REC SETUP	录制设置
+*	This phone's or tablet's own battery beside the camera's, since the system status bar is hidden on the monitor. Off keeps only the camera battery.	监看时系统状态栏是隐藏的，所以在这里同时显示本机电池和相机电池。关闭后只显示相机电池。
+*	BLE + Wi-Fi active	蓝牙与 Wi-Fi 已启用
+*	Live streaming to a service.	正在推流到直播服务。
+*	Preset options	预设选项
+*	Turn off IBIS for Gyroflow	为 Gyroflow 关闭机身防抖
+*	Calibrate your phone mount	校准手机安装方向
+*	About 20 seconds. Keep the phone clamped to the camera.	约 20 秒。请保持手机固定夹在相机上。
+*	Hold still while the ring fills	圆环填充时请保持不动
+*	Calibration complete	校准完成
+*	Your gyro data now lines up with this camera.	你的陀螺仪数据现在已经和这台相机对齐。
+*	Your phone mount moved during that take.	那次拍摄中手机安装位置发生了移动。
+*	Gyro logs	陀螺仪日志
+*	Cut short	提前结束
+*	Small gaps	有小段缺失
+*	Not calibrated	未校准
+*	Still recording	仍在录制
+*	Ready for Gyroflow	可用于 Gyroflow
+*	Delete this log?	删除这份日志？
+*	No logs yet	还没有日志
+*	Sample rate	采样率
+*	The camera	相机
+*	Another device	其他设备
+*	Add setup	添加方案
+*	Zoom moves are unavailable in D-Log2	D-Log2 下无法使用变焦推拉
+*	Selecting Video mode	正在选择视频模式
+*	Finding camera on Wi-Fi	正在 Wi-Fi 上寻找相机
+*	Waiting for camera Wi-Fi	正在等待相机 Wi-Fi
+*	Retrying Wi-Fi connection	正在重试 Wi-Fi 连接
+*	Waiting for the hotspot	正在等待热点
+*	Frame.io sign-in failed.	Frame.io 登录失败。
+*	Couldn't load Frame.io projects.	无法加载 Frame.io 项目。
+*	Frame.io isn't configured.	Frame.io 未配置。
+*	Frame.io has no available account.	Frame.io 没有可用账号。
+*	Load Frame.io projects before creating a project.	请先加载 Frame.io 项目，再新建项目。
+*	Frame.io created a project without an upload folder. Pick another project.	Frame.io 建出的项目没有上传文件夹，请换一个项目。
+*	Couldn't create the Frame.io project.	无法创建 Frame.io 项目。
+*	Camera route is no longer available.	相机链路已不可用。
+*	Frame.io returned an invalid upload status.	Frame.io 返回了无效的上传状态。
+*	Frame.io needs a validated internet connection.	Frame.io 需要已验证的互联网连接。
+*	Command channel warm	指令通道已就绪
+*	Nothing to remove.	没有可删除的内容。
+*	Audio muted during conform preview	一致性预览时音频已静音
+*	Focal length	焦距
+*	Starting the camera's stream.	正在启动相机推流。
+*	1080p from camera. Assists, scopes and camera controls are off in this mode.	相机直出 1080p。此模式下关闭辅助、示波器和相机控制。
+*	The camera's stream stopped. Trying again.	相机推流已中断，正在重试。
+*	The camera's stream did not come back.	相机推流没有恢复。
+*	Paste the stream key.	粘贴推流码。
+*	Setup options	方案选项
+*	Toggle selection	切换选择
+*	Select clip	选择片段
+*	Remove from favorites	取消收藏
+*	Add to favorites	加入收藏
+*	Deselect clip	取消选择片段
+*	Filter library	筛选素材库
+*	Image, Focus, and Audio controls.	图像、对焦与音频控制。
+*	More command controls below. Swipe up to reveal them.	下方还有更多控制。上滑显示。
+*	Increase duration	增加时长
+*	Decrease duration	减少时长
+*	Custom ratio	自定义比例
+*	Anamorphic desqueeze custom ratio	宽银幕去挤压自定义比例
+*	Shrinks every frame line about the centre, for stabilization or extraction margins.	把所有画幅线向中心收，为防抖或裁切留出余量。
+*	Phi Grid	黄金分割网格
+*	Action safe	动作安全框
+*	A dashed line inside each frame line. Keep the action inside it to leave room to stabilize or reframe.	每条画幅线内侧的虚线。把重要内容放在里面，留出防抖或重新构图的余量。
+*	Title safe	字幕安全框
+*	A dotted line inside each frame line for text and graphics.	每条画幅线内侧的点线，用于文字和图形。
+*	Show option help	显示选项说明
+*	Expand delivery progress	展开传输进度
+*	Switching networks…	正在切换网络…
+*	Pairing help and diagnostics	配对帮助与诊断
+*	Timecode not available	时间码不可用
+*	Read a saved script with adjustable scrolling.	阅读已保存的稿件，滚动速度可调。
+*	Paste text, choose a TXT or Markdown file, or import a direct HTTPS text link. Review it before replacing your saved script.	粘贴文本、选择 TXT 或 Markdown 文件，或导入直链 HTTPS 文本。替换已保存的稿件前请先预览。
+*	Use script replaces the saved script.	「使用稿件」会替换已保存的稿件。
+*	The script does not contain any readable text.	稿件里没有可读取的文字。
+*	The app will reconnect to the camera after loading the script.	加载稿件后应用会重新连接相机。
+*	Stop subject tracking	停止主体跟踪
+*	At least 4 characters, or empty for an open feed.	至少 4 个字符，开放画面源可留空。
+*	Save current zoom	保存当前变焦
+*	Close zoom	关闭变焦
+*	Edit view	编辑视图
+*	Open Source Code	打开源代码
+*	Open Privacy Policy	打开隐私政策
+*	Open Terms of Use	打开使用条款
+*	Open Licenses	打开许可证
+*	Open NOTICE	打开声明
+*	H.265 10-bit	H.265 10 位
+*	On + HDMI	开启 + HDMI
+*	Low Base	低基准
+*	High Base	高基准
+*	Auto Off	自动关闭
+*	Focus mode not read yet.	尚未读取对焦模式。
+*	Focus pull needs an AF mode; the body is in MF.	焦点转换需要自动对焦模式，当前机身是手动对焦。
+*	Take over this camera?	接管这台相机？
+*	Take Over	接管
+*	The camera did not connect.	相机没有连接上。
+*	Camera connection failed.	相机连接失败。
+*	Setting not available	该设置当前不可用
+*	DJI Black	DJI 黑
+*	How you can use OpenPocketCine.	你可以怎样使用 OpenPocketCine。
+*	This network connection did not identify the selected camera.	此网络连接没有识别出所选相机。
+*	Could not connect	无法连接
+*	Connection needs attention	连接需要处理
+*	Restoring picture…	正在恢复画面…
+*	Waiting for picture…	等待画面…
+*	Imported looks land here. Auto stays on Built-in or DJI.	导入的风格会出现在这里。「自动」仍使用内置或 DJI 风格。
+*	Official DJI Rec.709 cube	DJI 官方 Rec.709 立方 LUT
+*	Osmo Action 5 Pro	Osmo Action 5 Pro
+CamerasMapping.kt	Connect	连接
+CamerasMapping.kt	Reconnect	重新连接
+CamerasMapping.kt	Pair	配对
+CamerasMapping.kt	Continue	继续
+CamerasMapping.kt	Connecting…	正在连接…
+CamerasMapping.kt	Next	下一步
+CamerasMapping.kt	On the camera	在相机上
+CamerasMapping.kt	On this phone	在这台手机上
+CamerasMapping.kt	Selected ${it.camera.name}	已选 ${it.camera.name}
+CamerasMapping.kt	${it.camera.model} · nearby	${it.camera.model} · 附近
+PairingWizard.kt	Connect	连接
+PairingWizard.kt	Reconnect	重新连接
+PairingWizard.kt	Pair	配对
+PairingWizard.kt	Continue	继续
+PairingWizard.kt	Connecting…	正在连接…
+PairingWizard.kt	Selected $it	已选 $it
+PairingWizard.kt	Review	检查
+MonitorScreenShare.kt	Stop sharing	停止共享
+OperatorSetupValues.kt	LINK	链路
+OperatorSetupValues.kt	Empty	空
+MonitorPlaybackSourceValues.kt	ON CAMERA	在相机上
+MonitorPlaybackSourceValues.kt	PROXY	代理
+MonitorStatusChrome.kt	STBY	待机
+MonitorZoomRuler.kt	ZOOM	变焦
+MonitorZoomRuler.kt	Zoom	变焦
+MonitorCameraPage.kt	Scanning for cameras	正在扫描相机
+MonitorChromeEdit.kt	Shown	显示
+MonitorChromeEdit.kt	Hidden	隐藏
+MonitorLinkHealth.kt	Poor	较差
+MonitorLinkHealth.kt	Watch	留意
+MonitorLinkHealth.kt	Stable	稳定
+MonitorInstantReview.kt	Instant playback	即时回放
+CaptureSheetHosting.kt	Setting not available	该设置当前不可用

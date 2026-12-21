@@ -1,0 +1,224 @@
+# Second pass: the rest of the copy that OpenCine keeps in *Values.kt / *Copy.kt / *Presentation.kt.
+# Columns: scope <TAB> English literal <TAB> Chinese
+*	The camera could not find this phone’s hotspot. Turn on the Wi-Fi hotspot, then try again.	相机找不到这台手机的热点。请打开 Wi-Fi 热点后重试。
+*	The camera never answered the video link.	相机没有响应视频链路。
+*	The camera didn't respond in time. Check Bluetooth and try again.	相机没有及时响应。请检查蓝牙后重试。
+*	The camera ended the connection. Try again.	相机中断了连接，请重试。
+*	Looking for the camera	正在寻找相机
+*	Reading Wi-Fi credentials…	正在读取 Wi-Fi 凭据…
+*	Joining camera Wi-Fi…	正在加入相机 Wi-Fi…
+*	Joining the camera’s Wi-Fi	正在加入相机 Wi-Fi
+*	Finding the camera	正在寻找相机
+*	Starting live view	正在启动实时画面
+*	Approve the network request to switch networks.	请允许系统的网络切换请求。
+*	Another device is using this camera. Connecting will disconnect it.	另一台设备正在使用这台相机，连接会把它断开。
+*	This setup can no longer be reached.	这个连接方案已经无法访问。
+*	Local Network access is off	本地网络权限已关闭
+*	USB camera access is off	USB 相机权限已关闭
+*	A permission is off	有权限未开启
+*	Wi-Fi is off	Wi-Fi 已关闭
+*	Bluetooth is off	蓝牙已关闭
+*	The phone doesn't see the camera on USB	手机在 USB 上看不到相机
+*	Camera not found	没找到相机
+*	The camera didn't answer over USB	相机没有通过 USB 响应
+*	The camera didn't answer	相机没有响应
+*	The camera refused the pairing	相机拒绝了配对
+*	The Wi-Fi password was refused	Wi-Fi 密码被拒绝
+*	Camera in use	相机正在使用中
+*	A different camera answered	响应的是另一台相机
+*	Couldn't join the camera's Wi-Fi	无法加入相机 Wi-Fi
+*	The camera dropped off USB	相机从 USB 断开
+*	The camera stopped responding	相机停止了响应
+*	This setup can't connect	这个方案无法连接
+*	Connection cancelled	连接已取消
+*	Couldn't open the camera over USB	无法通过 USB 打开相机
+*	Couldn't connect	无法连接
+*	The camera sets timecode only between takes.	相机只会在两次拍摄之间设置时间码。
+*	Turn on Rec TC to set the run mode, drop frame and origin.	打开录制时码后才能设置运行模式、丢帧和起始点。
+*	Current time	当前时间
+*	This camera connects over its own Wi-Fi only.	这台相机只能通过自己的 Wi-Fi 连接。
+*	The camera did not answer. Make sure it is turned on and nearby, then try again.	相机没有响应。请确认已开机且在附近，然后重试。
+*	Camera approval was not completed. Wake Luna and accept the connection on its screen.	相机端没有完成确认。请唤醒 Luna 并在它的屏幕上接受连接。
+*	Could not join Luna Wi-Fi. Keep the camera awake and accept Android's Wi-Fi connection request.	无法加入 Luna 的 Wi-Fi。请保持相机唤醒，并接受系统的 Wi-Fi 连接请求。
+*	The camera feed disconnected. Wake Luna and tap Retry.	相机画面已断开。请唤醒 Luna 后点「重试」。
+*	The camera Wi-Fi connected, but live view did not start. Close the Insta360 app and try again.	相机 Wi-Fi 已连上，但实时画面没有启动。请关闭 Insta360 应用后重试。
+*	Could not connect to Luna. Keep it awake, close the Insta360 app, and try again.	无法连接 Luna。请保持唤醒、关闭 Insta360 应用后重试。
+*	Allow Nearby devices and location access to discover your camera.	请允许「附近的设备」和位置信息权限，才能发现相机。
+*	This camera is already saved. Add the setup to its saved record.	这台相机已经保存过。请把方案加到它的记录里。
+*	This phone has no password for this setup. Edit the setup to enter it again.	这台手机没有这个方案的密码。请编辑方案重新输入。
+*	Select at least one clip.	请至少选择一个片段。
+*	Couldn't reach the internet after leaving the camera's Wi-Fi. Check cellular or home Wi-Fi and try again.	离开相机 Wi-Fi 后连不上互联网。请检查蜂窝数据或家庭 Wi-Fi 后重试。
+*	Share with other apps	分享到其他应用
+*	Waiting for Photos access…	正在等待相册权限…
+*	Saving to Photos…	正在保存到相册…
+*	Caching from camera…	正在从相机缓存…
+*	Caching from camera	正在从相机缓存
+*	The stream ended: the network did not come back within 2 minutes.	推流已结束：网络在 2 分钟内没有恢复。
+*	Could not reach the streaming server. Check this phone's internet connection, then go live again.	连不上推流服务器。请检查本机网络后重新开播。
+*	The stream ended when the app left the screen.	应用离开前台后推流结束。
+*	Allow microphone access in Settings to go live.	请在设置里允许麦克风权限后再开播。
+*	The camera did not start its stream. Try again, or choose Camera feed in the live stream settings.	相机没有启动推流。请重试，或在直播设置里选择「相机画面」。
+*	The camera stopped responding. Hold its power button about 10 seconds to restart it, then go live again.	相机停止响应。长按电源键约 10 秒重启后再开播。
+*	The camera is not responding. Hold its power button about 10 seconds to restart it.	相机没有响应。长按电源键约 10 秒重启。
+*	The phone is hot. The stream continues; give it air or shade.	手机发热。推流会继续，请让它通风或遮阴。
+*	Battery is low. The stream continues until the phone stops it.	电量偏低。推流会继续，直到系统中断。
+*	Camera Wi-Fi has no internet	相机 Wi-Fi 没有互联网
+*	Connect a camera to go live.	连接相机后才能开播。
+*	Set from the camera when you go live.	开播时由相机设定。
+*	The camera feed scaled up to 1080p, with your LUT.	相机画面放大到 1080p，套用你的 LUT。
+*	Sharper picture, encoded by the camera, standard color, no LUT.	画质更锐利，由相机编码，标准色彩，不套 LUT。
+*	Save a shared network in the camera's Wi-Fi setup to use this.	在相机的 Wi-Fi 设置里保存一个共享网络后可用。
+*	That looks like an address, not a key. Put the address in Server and the key here.	这看起来是地址而不是推流码。地址填在「服务器」，推流码填在这里。
+*	Remove the stream key?	移除推流码？
+*	Viewers see the stream end. Camera recording is not affected.	观众会看到直播结束，相机录制不受影响。
+*	Settings are locked while a stream runs.	推流进行中时设置被锁定。
+*	Unlock this phone to read the saved key.	解锁手机后才能读取已保存的推流码。
+*	Not encrypted: the stream and its key travel in the clear.	未加密：推流内容和推流码都以明文传输。
+*	Go live button on the monitor	监看画面上的「开始直播」按钮
+*	LUT, with the camera's sound. Camera recording is separate.	带 LUT，使用相机的声音。相机录制另算。
+*	Camera recording is separate.	相机录制另算。
+*	Ends the stream	结束推流
+*	Restart stream	重新开始推流
+*	End stream	结束推流
+*	Keep streaming	继续推流
+*	End the stream?	结束推流？
+*	Go live, unavailable	开始直播（不可用）
+*	This phone is on the camera's own Wi-Fi, which has no internet. To go live, connect the camera over a shared network or use mobile data.	这台手机在相机自己的 Wi-Fi 上，没有互联网。要开播，请让相机通过共享网络连接，或改用移动数据。
+*	This service takes a vertical picture: the stream is a 9:16 center crop of the camera picture, with the LUT and the camera's sound.	这个平台要求竖屏：推流是相机画面的 9:16 居中裁切，带 LUT 和相机声音。
+*	Preview of the first 4,000 characters. The complete script will be saved.	预览前 4000 个字符，完整稿件会被保存。
+*	Use a direct HTTPS link to a TXT or Markdown file.	使用指向 TXT 或 Markdown 文件的 HTTPS 直链。
+*	On camera Wi-Fi, links need another internet connection, such as mobile data. The app stays connected to the camera.	在相机 Wi-Fi 下，链接需要另一条互联网连接（如移动数据），应用会保持与相机的连接。
+*	Choose a script of 256 KiB or less.	请选择 256 KiB 以内的稿件。
+*	Choose a UTF-8 text or Markdown file.	请选择 UTF-8 文本或 Markdown 文件。
+*	Choose a .txt or .md file, or a direct text or Markdown link.	选择 .txt 或 .md 文件，或直接的文本 / Markdown 链接。
+*	This link opens a webpage. Use a direct text or Markdown download link.	这个链接打开的是网页，请使用直接的文本或 Markdown 下载链接。
+*	Enter a public HTTPS link to a text or Markdown script.	请输入文本或 Markdown 稿件的公开 HTTPS 链接。
+*	The link did not return a readable HTTPS text file. Use a direct TXT or Markdown link.	链接没有返回可读的 HTTPS 文本文件，请使用直接的 TXT 或 Markdown 链接。
+*	The script could not be loaded. Try again.	无法加载稿件，请重试。
+*	The script could not be saved on this device.	无法把稿件保存到这台设备。
+*	No internet connection. On camera Wi-Fi, turn on mobile data or use Paste or Import file.	没有网络连接。在相机 Wi-Fi 下请开启移动数据，或改用「粘贴」「导入文件」。
+*	Leave camera Wi-Fi?	离开相机 Wi-Fi？
+*	This phone's or tablet's own battery beside the camera's, since the system status bar is hidden on the monitor. Off keeps only the camera battery.	监看时系统状态栏是隐藏的，所以在这里同时显示本机电池和相机电池。关闭后只显示相机电池。
+*	A red frame around the screen while the camera records, readable from across the set. Display only.	相机录制时在屏幕四周显示红框，在片场远处也能看清。仅显示。
+*	Waiting for the camera to report its color curve. False color, zebra and LUT exposure return on their own once it does.	正在等待相机上报色彩曲线。相机上报后，假色、斑马纹和 LUT 曝光会自行恢复。
+*	Nothing in this tab matches the filters.	此标签页没有符合筛选的内容。
+*	Nothing on this camera yet. Record a clip, then pull to refresh.	这台相机上还没有内容。录一段后下拉刷新。
+*	Nothing favorited yet. Star a clip to find it here.	还没有收藏。给片段加星就能在这里找到。
+*	No videos on this camera yet. Record a clip, then pull to refresh.	这台相机上还没有视频。录一段后下拉刷新。
+*	No photos on this camera yet. Capture a still, then pull to refresh.	这台相机上还没有照片。拍一张后下拉刷新。
+*	Camera disconnected. Showing clips cached on this phone.	相机已断开，显示本机缓存的片段。
+*	Tap to open · Hold, then drag to select	点按打开 · 长按后拖动多选
+*	Swipe to scroll · Hold or drag sideways to select	滑动滚动 · 长按或横向拖动多选
+*	Reading camera media…	正在读取相机素材…
+*	Listing clips on camera…	正在列出相机片段…
+*	No matching clips	没有匹配的片段
+*	Camera disconnected	相机已断开
+*	No cached clips	没有缓存片段
+*	No clips yet	还没有片段
+*	All clips	全部片段
+*	Listing camera clips…	正在列出相机片段…
+*	Connect the camera to list clips.	连接相机后可列出片段。
+*	Camera did not enter playback.	相机没有进入回放模式。
+*	Playback is open on the camera. Close to return to live view.	相机上已打开回放，关闭后回到实时画面。
+*	No clips on the camera.	相机上没有片段。
+*	Could not list camera clips.	无法列出相机片段。
+*	That clip cannot be deleted from here.	这个片段不能从这里删除。
+*	Could not download that clip.	无法下载该片段。
+*	Could not load that thumbnail.	无法加载缩略图。
+*	Loading clip from camera…	正在从相机加载片段…
+*	Delete this clip from the camera?	从相机删除这个片段？
+*	Delete from the camera card	从相机存储卡删除
+*	Back 15 seconds	后退 15 秒
+*	Forward 15 seconds	前进 15 秒
+*	Restart clip	重新播放
+*	Previous clip	上一个片段
+*	Next clip	下一个片段
+*	Close conform preview	关闭一致性预览
+*	A restore control stays in the corner	角落会保留一个恢复按钮
+*	Show playback controls	显示回放控制
+*	Hide playback controls	隐藏回放控制
+*	Show star rating	显示星级
+*	Hide star rating	隐藏星级
+*	Save a live frame or use a paused clip frame from Playback.	保存一帧实时画面，或用回放里暂停的那一帧。
+*	Reference framing differs. Match the source aspect and desqueeze, or replace the reference.	参考的画幅不一致。请匹配源的画幅比例和去挤压设置，或替换参考。
+*	Wait for a fresh live picture and try again.	等新的实时画面出现后再试。
+*	Wait for the paused frame and try again.	等画面暂停后再试。
+*	Tap the toolbar button to show or hide the centre crosshair.	点工具栏按钮可显示或隐藏中心十字线。
+*	Fades the grid, crosshair, frame lines and safe areas together.	同时淡化网格、十字线、画幅线和安全框。
+*	How dark the picture outside the frame lines turns.	画幅线之外的画面压暗程度。
+*	Type w:h or a decimal, from 0.25 to 4.0.	输入 w:h 或小数，范围 0.25 至 4.0。
+*	Share of the frame line's width and height, from 50% to 99%.	画幅线宽高的占比，50% 至 99%。
+*	Open the app on your phone	请在手机上打开应用
+*	Waiting for phone	正在等待手机
+*	Phone unavailable	手机不可用
+*	No camera connected	未连接相机
+*	Feed paused	画面已暂停
+*	Waiting for preview	正在等待预览
+*	Camera monitor	相机监看
+*	Recording state unknown	录制状态未知
+*	Focus box locked	对焦框已锁定
+*	Focus box unlocked	对焦框已解锁
+*	More settings below	下方还有更多设置
+*	Waiting for the link.	正在等待链路。
+*	Link is clean. · Stable	链路良好 · 稳定
+*	Some loss on the link. · Watch	链路有少量丢包 · 留意
+*	Link is weak. · Poor	链路较弱 · 较差
+*	Connecting (Bluetooth)…	正在连接（蓝牙）…
+*	Pairing…	正在配对…
+*	Opening datalink…	正在打开数据链路…
+*	Pocket uses Bluetooth to pair, then the camera's own Wi-Fi for HEVC. USB-C, hotspot, and HDMI capture are not in this build.	Pocket 先用蓝牙配对，再用相机自己的 Wi-Fi 传 HEVC。USB-C、热点和 HDMI 采集不在这个版本里。
+*	Where the BLE → Wi-Fi → datalink handshake is right now.	蓝牙 → Wi-Fi → 数据链路的握手现在进行到哪一步。
+*	SSID joined for this session. The password stays in the Android Keystore on this phone.	本次会话加入的 SSID。密码保存在这台手机的 Android Keystore 里。
+*	Pair from the home list. Settings does not start a new pair. That stays on Your cameras.	从主页列表发起配对。设置页不会开始新的配对，那在「你的相机」里。
+*	Opens the monitor with an eye on each element you can show or hide.	打开监看，每个可显示或隐藏的元素旁都有眼睛图标。
+*	Sign in to upload clips from the share popup. Frame.io needs the internet, so the phone hops off the camera Wi‑Fi for the upload.	登录后可在分享弹窗上传片段。Frame.io 需要联网，上传时手机会暂时离开相机 Wi‑Fi。
+*	Switch the camera between Video, Photo and the time-based modes. The camera reports which modes it supports.	让相机在视频、照片和按时间计的模式之间切换。可用模式由相机上报。
+*	Short confirmation pulses for switches, settings, and gimbal limits. A connected controller also rumbles at a stop.	开关、设置和云台限位会给出短促的确认振动。连接手柄时到达尽头也会振动。
+*	How large the on-screen stick is. Medium is the default. Large is easier to grab; Small keeps more of the picture clear.	屏幕摇杆的大小。默认中号：大号更好抓，小号让画面更清爽。
+*	Reverse left and right on the on-screen stick. Off is the default. A game controller is unchanged.	反转屏幕摇杆的左右。默认关闭；游戏手柄不受影响。
+*	Reverse up and down on the on-screen stick. Off is the default. A game controller is unchanged.	反转屏幕摇杆的上下。默认关闭；游戏手柄不受影响。
+*	Ignore small movements near the center. The default is 8%. Increase it to make the center less sensitive.	忽略中心附近的小幅动作，默认 8%。调高可让中心更不敏感。
+*	Standard keeps the current feel. Linear responds evenly. Fine makes small movements gentler.	标准保持当前手感，线性响应均匀，细腻让小动作更柔和。
+*	Which analog stick pans and tilts. Left is the default. The other stick does not move the gimbal.	指定哪个摇杆控制平移和俯仰。默认左摇杆；另一个摇杆不会动云台。
+*	Charcoal field-monitor chrome with Sky Blue accents, tuned for low reflection on set.	炭灰色监看外观配天蓝点缀，为片场低反光调校。
+*	Connection, live view, controls, and troubleshooting.	连接、实时画面、控制和故障排查。
+*	Opens a public issue form on GitHub for this project.	在 GitHub 上打开本项目的公开问题表单。
+*	This build cannot send automatic reports. You can still share or delete reports stored on this phone.	此版本无法发送自动报告。你仍可分享或删除本机保存的报告。
+*	Start an idea in this project's feature-request discussion.	在本项目的功能建议讨论里发起想法。
+*	How healthy the camera link is right now: delivery, not radio RSSI.	相机链路此刻的健康度：看的是数据送达，不看无线信号强度。
+*	Removes cached clips, thumbnails and camera indexes for every camera. Cameras reload their library when connected.	删除所有相机的缓存片段、缩略图和索引。连接相机后会重新加载。
+*	Looks apply on this phone. The file on the camera is unchanged.	风格只在本机生效，相机上的文件不变。
+*	Cached clips, thumbnails and camera indexes for every camera on this phone.	这台手机上所有相机的缓存片段、缩略图和索引。
+*	The camera color mode selects D-Log, D-Log2, Rec.709, or HLG automatically.	相机色彩模式会自动选择 D-Log、D-Log2、Rec.709 或 HLG。
+*	Video paints video-level IRE stripes (green 41–48, pink 61–70, red clip) over the picture.	视频档在画面上按 IRE 显示条纹（绿色 41–48，粉色 61–70，红色为过曝）。
+*	Rec.709 look (709) or the raw signal (LOG), set under Read. Limits paints only shadow and highlight warnings, leaving other colors untouched.	选择 Rec.709 观看（709）或原始信号（LOG），在「读数」里设置。「限值」只画暗部与高光警示，其他颜色不变。
+*	Show a compact color key over live view while False Color is active.	假色开启时在实时画面上显示紧凑色标。
+*	Higher sensitivity catches finer edges but can get noisy on detailed scenes.	灵敏度越高越能捕捉细微边缘，但细节丰富的场景会更容易出现噪点。
+*	Choose the edge color that stays readable over your typical scene.	选择在常见场景中始终清晰可辨的边缘颜色。
+*	Shows the picture in black and white while peaking is on, so the edges stand out. The LUT stays selected.	峰值开启时以黑白显示画面，让边缘更突出，LUT 仍保持选中。
+*	Switch between native 0-255 encoded codes and a 0-100 monitoring IRE scale.	在原生 0-255 编码码值和 0-100 IRE 监看刻度之间切换。
+*	High zebra warns when bright detail approaches clipping after the active log curve is compensated.	高光斑马纹在补偿当前 Log 曲线后，提示高光细节接近过曝。
+*	Midtone zebra gives a curve-compensated reference band for faces or key subject exposure.	中间调斑马纹提供经曲线补偿的参考带，用于人脸或主体曝光。
+*	Raise trace intensity when the waveform is hard to read in bright light.	强光下波形不易看清时可提高轨迹亮度。
+*	Raise trace intensity when channel separation is hard to see.	通道分离不易看清时可提高轨迹亮度。
+*	Raise trace intensity when the chroma plot is hard to read.	色度图不易看清时可提高轨迹亮度。
+*	Gyroflow can't correct footage the camera already stabilized.	相机已做防抖的素材，Gyroflow 无法再校正。
+*	Also switch off VR on the lens.	镜头上的 VR 也请关闭。
+*	Share a log to your computer, open it in Gyroflow with the clip, then pick your lens.	把日志分享到电脑，和片段一起用 Gyroflow 打开，再选择镜头。
+*	That didn't line up. Let's try once more.	没有对齐，再试一次。
+*	The camera changed. Let's start over.	相机变了，重新开始。
+*	Recording started. Calibrate again after you stop.	已开始录制，停止后再校准。
+*	The camera disconnected. Calibrate again when it's back.	相机已断开，恢复后再校准。
+*	Turn on Gyro, then hit record. Each take saves a log you can open in Gyroflow.	打开陀螺仪再开始录制。每次拍摄都会存一份日志，可在 Gyroflow 中打开。
+*	The camera didn't accept the change. IBIS is still on.	相机没有接受这次修改，机身防抖仍开着。
+*	Couldn't turn IBIS back on. Check it on the camera.	无法重新开启机身防抖，请在相机上检查。
+*	This phone's gyroscope is unavailable.	这台手机的陀螺仪不可用。
+*	Gyro stopped because the sensor stopped reporting.	陀螺仪已停止：传感器停止上报。
+*	Gyro stopped because samples were lost.	陀螺仪已停止：样本丢失。
+*	Gyro stopped because recording events could not be saved in time.	陀螺仪已停止：录制事件未能及时保存。
+*	The gyro log could not be saved.	无法保存陀螺仪日志。
+*	Gyro logs could not be opened.	无法打开陀螺仪日志。
+*	This log can't be shared yet.	这份日志还不能分享。
+*	The gyro log could not be deleted.	无法删除陀螺仪日志。
+*	Some interrupted logs could not be recovered. Saved logs are still here.	部分中断的日志无法恢复，已保存的日志还在。
+*	is still recording.	正在录制。

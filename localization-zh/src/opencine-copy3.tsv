@@ -1,0 +1,191 @@
+# Third pass: short labels, scoped to the file that owns them so they cannot hit logic values.
+# Columns: scope <TAB> English literal <TAB> Chinese
+MonitorTeleprompterCopy.kt	Teleprompter	提词器
+MonitorTeleprompterCopy.kt	Script	稿件
+MonitorTeleprompterCopy.kt	Pasted script	粘贴的稿件
+MonitorTeleprompterCopy.kt	No script loaded	未加载稿件
+MonitorTeleprompterCopy.kt	Saved on this device	已保存在本机
+MonitorTeleprompterCopy.kt	Add script	添加稿件
+MonitorTeleprompterCopy.kt	Import file	导入文件
+MonitorTeleprompterCopy.kt	Import link	导入链接
+MonitorTeleprompterCopy.kt	Refresh	刷新
+MonitorTeleprompterCopy.kt	Edit	编辑
+MonitorTeleprompterCopy.kt	Edit script	编辑稿件
+MonitorTeleprompterCopy.kt	Add or edit script	添加或编辑稿件
+MonitorTeleprompterCopy.kt	Read	阅读
+MonitorTeleprompterCopy.kt	Open	打开
+MonitorTeleprompterCopy.kt	Read a script	阅读稿件
+MonitorTeleprompterCopy.kt	Play	播放
+MonitorTeleprompterCopy.kt	Pause	暂停
+MonitorTeleprompterCopy.kt	Teleprompter settings	提词器设置
+MonitorTeleprompterCopy.kt	Done	完成
+MonitorTeleprompterCopy.kt	Close	关闭
+MonitorTeleprompterCopy.kt	Loading script	正在加载稿件
+MonitorTeleprompterCopy.kt	Preview	预览
+MonitorTeleprompterCopy.kt	Use script	使用稿件
+MonitorTeleprompterCopy.kt	Mirror text	镜像文字
+MonitorTeleprompterCopy.kt	Live preview	实时预览
+MonitorTeleprompterCopy.kt	Background opacity	背景不透明度
+MonitorTeleprompterCopy.kt	Text size	文字大小
+MonitorTeleprompterCopy.kt	Scroll speed	滚动速度
+MonitorTeleprompterCopy.kt	Keep in clean view	在纯净视图中保留
+MonitorTeleprompterCopy.kt	Continue	继续
+MonitorPlaybackCopy.kt	Back to media	返回素材
+MonitorPlaybackCopy.kt	Favorite clip	收藏片段
+MonitorPlaybackCopy.kt	Clip information	片段信息
+MonitorPlaybackCopy.kt	Share clip	分享片段
+MonitorPlaybackCopy.kt	Delete clip from camera	从相机删除片段
+MonitorPlaybackCopy.kt	Close clip information	关闭片段信息
+MonitorPlaybackCopy.kt	Delete	删除
+MonitorPlaybackCopy.kt	Cancel deletion	取消删除
+MonitorPlaybackCopy.kt	Conform preview	一致性预览
+MonitorPlaybackCopy.kt	Mute	静音
+MonitorPlaybackCopy.kt	Unmute	取消静音
+MonitorPlaybackCopy.kt	Loop playback	循环播放
+MonitorPlaybackCopy.kt	Rotate picture	旋转画面
+MonitorPlaybackCopy.kt	CONFORM PREVIEW	一致性预览
+MonitorPlaybackCopy.kt	Real time	实时
+MonitorPlaybackCopy.kt	Playback position	播放位置
+MonitorPlaybackCopy.kt	Use as reference	用作参考
+MonitorAssistToolValues.kt	Parade	分量图
+MonitorAssistToolValues.kt	Peaking	峰值对焦
+MonitorAssistToolValues.kt	False Color	假色
+MonitorAssistToolValues.kt	Zebra	斑马纹
+MonitorAssistToolValues.kt	Waveform	波形图
+MonitorAssistToolValues.kt	RGB Parade	RGB 分量图
+MonitorAssistToolValues.kt	Histogram	直方图
+MonitorAssistToolValues.kt	Vectorscope	矢量示波器
+MonitorAssistToolValues.kt	Traffic Lights	信号灯
+MonitorAssistToolValues.kt	ND Suggestion	ND 建议
+MonitorAssistToolValues.kt	EV Meter	EV 测光表
+MonitorAssistToolValues.kt	Audio Levels	音频电平
+MonitorAssistToolValues.kt	Guides	参考线
+MonitorAssistToolValues.kt	Grid	网格
+MonitorAssistToolValues.kt	Crosshair	十字线
+MonitorAssistToolValues.kt	Level	水平仪
+MonitorAssistToolValues.kt	Anamorphic Desqueeze	宽银幕去挤压
+MonitorAssistToolValues.kt	Mirror	镜像
+MonitorFramingValues.kt	Film	电影
+MonitorFramingValues.kt	Social	社交
+MonitorFramingValues.kt	Custom	自定义
+MonitorFramingValues.kt	Thirds	三分线
+MonitorFramingValues.kt	Diagonal	对角线
+MonitorReferenceCopy.kt	Reference	参考
+MonitorReferenceCopy.kt	Saved reference	已保存的参考
+MonitorReferenceCopy.kt	No reference saved	还没有保存参考
+MonitorReferenceCopy.kt	Save live frame	保存实时帧
+MonitorReferenceCopy.kt	Replace reference	替换参考
+MonitorReferenceCopy.kt	Show reference	显示参考
+MonitorReferenceCopy.kt	Mode	模式
+MonitorReferenceCopy.kt	Blend	叠加
+MonitorReferenceCopy.kt	Split	分屏
+MonitorReferenceCopy.kt	Blink	闪烁
+MonitorReferenceCopy.kt	Blink interval	闪烁间隔
+MonitorReferenceCopy.kt	Reference side	参考显示在
+MonitorReferenceCopy.kt	Left	左
+MonitorReferenceCopy.kt	Right	右
+MonitorReferenceCopy.kt	Opacity	不透明度
+MonitorReferenceCopy.kt	Replace reference?	替换参考？
+MonitorReferenceCopy.kt	Replace	替换
+MonitorReferenceCopy.kt	Reference unavailable	参考不可用
+MonitorReferenceCopy.kt	Saving reference	正在保存参考
+MonitorReferenceCopy.kt	Reference saved	参考已保存
+MonitorReferenceCopy.kt	No saved reference	没有已保存的参考
+MonitorReferenceCopy.kt	Reference divider	参考分隔线
+MonitorStatusChrome.kt	Recording	录制中
+MonitorStatusChrome.kt	Standby	待机
+MonitorAudioValues.kt	Vertical	垂直
+MonitorAudioValues.kt	Horizontal	水平
+MonitorDisplaySettings.kt	Shown	显示
+MonitorDisplaySettings.kt	Hidden	隐藏
+CameraRecordingValues.kt	Standard	标准
+CameraRecordingValues.kt	Vivid	鲜艳
+CameraRecordingValues.kt	Dolby Vision	杜比视界
+MonitorOperatorScene.kt	Connected	已连接
+MonitorOperatorScene.kt	Live	实时
+MonitorOperatorScene.kt	Diagnostics	诊断
+LiveGimbalChrome.kt	Speed	速度
+LiveGimbalChrome.kt	Ramp	渐变
+LiveGimbalChrome.kt	Double-tap	双击
+OperatorSetupValues.kt	Idle	空闲
+OperatorSetupValues.kt	Failed	失败
+OperatorSetupValues.kt	Finding	正在查找
+MonitorDeliveryBatchValues.kt	Share	分享
+MonitorDeliveryBatchValues.kt	Upload	上传
+MonitorDeliveryBatchValues.kt	Stalled	已停滞
+MonitorDeliveryBatchValues.kt	Exporting	正在导出
+MonitorDeliveryBatchValues.kt	Preparing…	正在准备…
+MonitorDeliveryBatchValues.kt	Uploading	正在上传
+LiveStreamPresentation.kt	Live stream	直播
+LiveStreamPresentation.kt	Service	服务
+LiveStreamPresentation.kt	Server	服务器
+LiveStreamPresentation.kt	Stream key	推流码
+LiveStreamPresentation.kt	Paste stream key	粘贴推流码
+LiveStreamPresentation.kt	Paste	粘贴
+LiveStreamPresentation.kt	Save	保存
+LiveStreamPresentation.kt	Saved	已保存
+LiveStreamPresentation.kt	Remove	移除
+LiveStreamPresentation.kt	Quality	画质
+LiveStreamPresentation.kt	Go live	开始直播
+LiveStreamPresentation.kt	Reconnecting	正在重连
+LiveStreamPresentation.kt	Stop	停止
+LiveStreamPresentation.kt	Dismiss	忽略
+LiveStreamPresentation.kt	Retry	重试
+LiveStreamPresentation.kt	Good	良好
+LiveStreamPresentation.kt	Slow network	网络较慢
+LiveStreamPresentation.kt	Offline	离线
+LiveStreamPresentation.kt	No camera	没有相机
+LiveStreamPresentation.kt	Camera feed	相机画面
+NikonTimecodeSettings.kt	Rec Run	录制运行
+NikonTimecodeSettings.kt	Free Run	自由运行
+NikonTimecodeSettings.kt	Reset	重置
+CamerasMapping.kt	NOT CONNECTED	未连接
+CamerasMapping.kt	Hotspot	热点
+CamerasMapping.kt	Cancel	取消
+CamerasMapping.kt	Back	返回
+MonitorCapturePresentation.kt	Not set	未设置
+MonitorCapturePresentation.kt	Auto	自动
+MultiviewScreenValues.kt	Format	格式
+MonitorPlaybackSourceValues.kt	ORIGINAL · ON PHONE	原始文件 · 在手机上
+MediaPresentation.kt	Videos	视频
+MediaPresentation.kt	Photos	照片
+MediaPresentation.kt	Favorites	收藏
+MediaPresentation.kt	Small thumbnails	小缩略图
+MediaPresentation.kt	Medium thumbnails	中缩略图
+MediaPresentation.kt	Large thumbnails	大缩略图
+GyroCopy.kt	GYRO OFFLINE	陀螺仪离线
+GyroCopy.kt	Gyro armed	陀螺仪已就绪
+GyroCopy.kt	Gyro recording	正在记录陀螺仪
+GyroCopy.kt	Gyro saving the take	正在保存这次拍摄的陀螺仪数据
+GyroCopy.kt	Gyro recording with small gaps	陀螺仪记录有小段缺失
+GyroCopy.kt	Gyro error. Opens gyro logs.	陀螺仪出错。打开陀螺仪日志。
+GyroCopy.kt	Gyro waiting for the camera	陀螺仪正在等待相机
+GyroCopy.kt	Phone mount moved	手机安装位置发生移动
+GyroCopy.kt	Turn off IBIS	关闭机身防抖
+GyroCopy.kt	Keep it on	保持开启
+GyroCopy.kt	Phone mount	手机安装方向
+GyroCopy.kt	Get started	开始
+GyroCopy.kt	Use last calibration	使用上次校准
+GyroCopy.kt	Hold the camera level	保持相机水平
+GyroCopy.kt	Slowly tilt the lens up	缓慢上抬镜头
+GyroCopy.kt	Tilt up and lean to one side	上抬并向一侧倾斜
+GyroCopy.kt	Step 2 of 3	第 2 步 / 共 3 步
+GyroCopy.kt	Step 1 done	第 1 步完成
+GyroCopy.kt	Connect your camera to calibrate	连接相机后才能校准
+GyroCopy.kt	Stop recording to calibrate	停止录制后才能校准
+GyroCopy.kt	Hold steadier	再稳一点
+GyroCopy.kt	Recalibrate now?	现在重新校准？
+GyroCopy.kt	Recalibrate	重新校准
+GyroCopy.kt	Not now	以后再说
+GyroCopy.kt	Dismiss tip	不再提示
+GyroCopy.kt	Today	今天
+GyroCopy.kt	Yesterday	昨天
+GyroCopy.kt	Select	选择
+GyroCopy.kt	Share log	分享日志
+GyroCopy.kt	Ready	就绪
+GyroCopy.kt	Turn on Gyro	打开陀螺仪
+GyroCopy.kt	Details	详情
+GyroCopy.kt	Starts	起点
+GyroCopy.kt	Smoothness	平滑度
+GyroCopy.kt	No gaps	无缺失
+GyroCopy.kt	Calibrate phone mount	校准手机安装方向
